@@ -1,0 +1,177 @@
+body {
+    background: linear-gradient(135deg, #eef4ff 0%, #d9e9ff 45%, #fdf7ff 100%);
+    color: #1f2937;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 960px;
+}
+
+.hero-wrapper {
+    margin-bottom: 1.75rem;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #2563eb 0%, #3b82f6 50%, #8b5cf6 100%);
+}
+
+.hero-badge {
+    background: rgba(255, 255, 255, 0.18);
+    color: rgba(255, 255, 255, 0.95);
+    padding: 0.65rem 1rem;
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    font-weight: 800;
+}
+
+.hero-subtitle {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.95;
+}
+
+.btn-gradient {
+    background: linear-gradient(90deg, #4f46e5 0%, #2563eb 100%);
+    border: none;
+    color: white;
+}
+
+.btn-gradient:hover,
+.btn-gradient:focus {
+    background: linear-gradient(90deg, #4338ca 0%, #1d4ed8 100%);
+}
+
+.card {
+    border: none;
+    border-radius: 1.25rem;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+    background: white;
+    border-radius: 1.25rem;
+}
+
+#posts-list .card {
+    margin-bottom: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#posts-list .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.12);
+}
+
+#posts-list .card-title {
+    color: #1d4ed8;
+}
+
+.post-card .card-body {
+    padding: 1.3rem;
+}
+
+.post-card p {
+    color: #334155;
+}
+
+#status-message {
+    min-width: 180px;
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+#post-form {
+    background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(248,250,252,0.9));
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+}
+
+#post-form button {
+    min-width: 140px;
+}
+
+#posts-list p.text-muted {
+    margin-bottom: 0;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+@media (max-width: 576px) {
+    #post-form {
+        padding: 1rem;
+    }
+}
+
+.card {
+    border: none;
+    border-radius: 1.25rem;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.card-body {
+    background: white;
+    border-radius: 1.25rem;
+}
+
+#posts-list .card {
+    margin-bottom: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#posts-list .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 24px 48px rgba(15, 23, 42, 0.12);
+}
+
+#posts-list .card-title {
+    color: #1d4ed8;
+}
+
+#status-message {
+    min-width: 180px;
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+#post-form {
+    background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(248,250,252,0.9));
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+}
+
+#post-form button {
+    min-width: 140px;
+}
+
+#posts-list p.text-muted {
+    margin-bottom: 0;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+@media (max-width: 576px) {
+    #post-form {
+        padding: 1rem;
+    }
+}
